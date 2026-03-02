@@ -1,0 +1,67 @@
+# ============================================================
+# LLM → SLM: Pruning + Knowledge Distillation
+# Install all dependencies: pip install -r requirements.txt
+# ============================================================
+
+# ---- Core ML Framework ----
+torch>=2.2.0
+torchvision>=0.17.0
+torchaudio>=2.2.0
+
+# ---- HuggingFace Ecosystem ----
+transformers>=4.44.0
+accelerate>=0.30.0
+datasets>=2.20.0
+tokenizers>=0.19.0
+huggingface-hub>=0.24.0
+peft>=0.11.0
+trl>=0.9.0
+
+# ---- Evaluation ----
+lm-eval>=0.4.3
+evaluate>=0.4.2
+rouge-score>=0.1.2
+
+# ---- Efficient Training ----
+deepspeed>=0.14.0
+bitsandbytes>=0.43.1
+scipy>=1.13.0
+ninja>=1.11.0
+
+# ---- Attention Optimization (optional but recommended) ----
+# flash-attn>=2.5.8  # Requires CUDA 11.6+ and manual build; uncomment if supported
+einops>=0.8.0
+xformers>=0.0.26
+
+# ---- Sparse / Unstructured Pruning (SparseGPT / Wanda style) ----
+# (bundled in prune.py; no extra package required)
+
+# ---- Numerical / Scientific ----
+numpy>=1.26.0
+scipy>=1.13.0
+
+# ---- Data & Tokenization ----
+sentencepiece>=0.2.0
+tiktoken>=0.7.0
+protobuf>=4.25.3
+
+# ---- Logging & Monitoring ----
+wandb>=0.17.0
+tensorboard>=2.16.0
+tqdm>=4.66.0
+
+# ---- Configuration & CLI ----
+pyyaml>=6.0.1
+rich>=13.7.0
+click>=8.1.7
+
+# ---- Jupyter (optional, for exploration notebooks) ----
+jupyter>=1.0.0
+ipywidgets>=8.1.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# ---- Utilities ----
+psutil>=5.9.0
+gputil>=1.4.0
+tabulate>=0.9.0

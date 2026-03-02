@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Model outputs and checkpoints
+output/
+pruned_*/
+distilled_*/
+*.bin
+*.safetensors
+*.pt
+*.pth
+checkpoint-*/
+
+# Evaluation results
+eval_results*.json
+comparison*.json
+
+# WandB / TensorBoard
+wandb/
+runs/
+tb_logs/
+
+# HuggingFace cache
+.cache/
+~/.cache/huggingface/
+
+# Environment variables (never commit tokens/secrets)
+.env
+.env.*
+*.token
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
